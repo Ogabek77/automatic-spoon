@@ -1,0 +1,8 @@
+# Only what the build and the /api function need goes to Vercel.
+node_modules
+dist
+.env*
+*.log
+.local-data
+tests
+scripts

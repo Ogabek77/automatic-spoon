@@ -1,0 +1,33 @@
+{
+  "name": "lazzat-kafe",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Telegram Mini App for a cafe / restaurant: menu, cart, Click/Payme payments, cashback, promo codes, reviews and an admin panel.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "tsc -p tsconfig.json --noEmit && tsc -p api/tsconfig.json --noEmit",
+    "test": "node --import tsx --test tests/api.test.ts",
+    "local": "tsx scripts/local-server.ts",
+    "e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "lucide-react": "^1.94.0",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5",
+    "zustand": "^5.1.0"
+  }
+}
